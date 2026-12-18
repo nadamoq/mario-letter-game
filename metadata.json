@@ -1,0 +1,6 @@
+{
+  "name": "ABC Quest - رحلة الحروف",
+  "description": "لعبة تفاعلية لتعليم الحروف الإنجليزية للأطفال بعمر عشر سنوات مع أنيميشن وموشن سكرول وتحديات صوتية وكتابية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
